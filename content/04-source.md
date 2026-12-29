@@ -88,7 +88,7 @@
 | `courage-to-be-disliked` | 《被讨厌的勇气》 | 已拆上线 |
 | `nonviolent-communication` | 《非暴力沟通》 | 已拆上线 |
 | `positive-discipline` + `positive-discipline-classroom` | 《正面管教》+《教室里的正面管教》（含英文 2000 原版 EPUB 交叉核对） | **本书（已拆上线）** |
-| `energy-management` | 《精力管理》 | 已下载本地，回「下一本」即拆 |
+| `energy-management` | 《精力管理》 | 已拆上线 |
 
 ## 五、拆解边界与使用红线
 
