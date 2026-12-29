@@ -1,0 +1,54 @@
+{
+  "groups": [
+    {
+      "title": "主作战页",
+      "items": [
+        {
+          "title": "一页作战手册（1–7 全）",
+          "path": "content/00-manual.md",
+          "tag": "核心"
+        }
+      ]
+    },
+    {
+      "title": "图解速记",
+      "items": [
+        {
+          "title": "出手前 30 秒作战图",
+          "path": "content/01-diagrams.md",
+          "tag": "Mermaid"
+        }
+      ]
+    },
+    {
+      "title": "落地工具",
+      "items": [
+        {
+          "title": "打印复制工具包",
+          "path": "content/02-print-cards.md",
+          "tag": "可复制"
+        }
+      ]
+    },
+    {
+      "title": "组合建制",
+      "items": [
+        {
+          "title": "小班阵型与三方会议",
+          "path": "content/03-classroom-combo.md",
+          "tag": "组合"
+        }
+      ]
+    },
+    {
+      "title": "附",
+      "items": [
+        {
+          "title": "来源与原文核对",
+          "path": "content/04-source.md",
+          "tag": "说明"
+        }
+      ]
+    }
+  ]
+}
